@@ -1,59 +1,263 @@
-#EXTM3U
-#EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_13"
-#EXTINF:-1 xui-id="1" tvg-id="" tvg-name="TRANS 7" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG__41YjYRYl1Rgg7w_Hjqds7.png" group-title="LOKAL ID HD",TRANS 7
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRuaFQU6DWniuXJ6NyMjhcAo
-#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-EALYMZlvZ0UkpKiRj079h.png" group-title="LOKAL ID HD",TRANS TV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRhT2UD172vZ7eX9wePkew8M
-#EXTINF:-1 xui-id="3" tvg-id="" tvg-name="INDOSIAR" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-phjaE0bkXev_5r5JXMb8X.png" group-title="LOKAL ID HD",INDOSIAR
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRmDUdjwG6cxY-fo1sXNNp7A
-#EXTINF:-1 xui-id="4" tvg-id="" tvg-name="SCTV" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-4KMZzWvWuJmtUXX_Pykft.png" group-title="LOKAL ID HD",SCTV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRsPxWAgyZTvEmHSbE_IUH5A
-#EXTINF:-1 xui-id="5" tvg-id="" tvg-name="RCTI" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG__fdkYCzWlCl3ZXPmfrnH6P.png" group-title="LOKAL ID HD",RCTI
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRgGwvgBkFz4lqoryvAzEKzA
-#EXTINF:-1 xui-id="6" tvg-id="" tvg-name="MNC TV" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_9v9MWDJyTNnNeOTP4Dh-72.png" group-title="LOKAL ID HD",MNC TV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRrhJF9VPC4X61h7pgJ37q6g
-#EXTINF:-1 xui-id="7" tvg-id="" tvg-name="GTV" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-_W8ecdRUSHxYbxtdS7gSd.png" group-title="LOKAL ID HD",GTV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRoVSjf2onxUm95pYqUSc5XI
-#EXTINF:-1 xui-id="8" tvg-id="" tvg-name="iNEWS" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_8FUWejrZ49wRlp4xJQJfeI.png" group-title="LOKAL ID HD",iNEWS
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRhpTq-DMNQZ98QzrWt1eciU
-#EXTINF:-1 xui-id="9" tvg-id="ANTV" tvg-name="ANTV" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_8WU9jCdVnmlafq6fxtKhIP.png" group-title="LOKAL ID HD",ANTV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRqU_VEZRv0Fl_8YeEZ8UsRY
-#EXTINF:-1 xui-id="10" tvg-id="" tvg-name="TV ONE" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_92MGjTjupGNOsPUiN2rLYF.png" group-title="LOKAL ID HD",TV ONE
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRoLZSjCtbWYbJccYhqBv5Hw
-#EXTINF:-1 xui-id="11" tvg-id="" tvg-name="MDTV" tvg-logo="http://spmid.pw:80/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEim9slaTxRX3y_G4ZmIjZmczXPIavISRhWSZwlVT26TrgkMllD6GZriwEjKgLA4GFc.png" group-title="LOKAL ID HD",MDTV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRlvPphvD7DU58u1jaFiwSr8
-#EXTINF:-1 xui-id="12" tvg-id="" tvg-name="METRO TV" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_9GLMwPPwqUugDAUiwa6-mm.png" group-title="LOKAL ID HD",METRO TV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRvW7Oloqnf-Bou7hIgIJAFU
-#EXTINF:-1 xui-id="13" tvg-id="" tvg-name="KOMPAS TV" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_9mo5Y9Ej8B1PbkVn2qUBu4.png" group-title="LOKAL ID HD",KOMPAS TV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRqAmGfRNjENFQ_JCy-XxTeM
-#EXTINF:-1 xui-id="14" tvg-id="" tvg-name="RTV" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG__5KekXvtVqsPZknC4JAgkt.png" group-title="LOKAL ID HD",RTV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRuIQ8nc1c3KRmjETIXrLoCw
-#EXTINF:-1 xui-id="15" tvg-id="" tvg-name="TVRI" tvg-logo="http://spmid.pw:80/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEhRGwelHrxkrzb8gYavbeoZRYIDwh87i28zk4BQfdpm0WM4Z8NgMbTDbrVE7No9nFg.png" group-title="LOKAL ID HD",TVRI
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRmlrxXri8Yev_22ZM8IQIuQ
-#EXTINF:-1 xui-id="16" tvg-id="" tvg-name="BERITA SATU" tvg-logo="http://spmid.pw:80/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEh5sQJoNPsr9gTPlYLFOfcTVVQMVxPFi7kucOXu4jG6sturvwL1o2ZGL8WCYZqKXgs.png" group-title="LOKAL ID HD",BERITA SATU
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRll5Th8Jid4Nl7iqGi7V6CE
+#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://www.dropbox.com/scl/fi/67u903eei2hlhl23gve0z/20261216_205312.png?rlkey=jim38p06gi4n79m3zi9usm4tf&st=krxo8l9z&dl=1" group-title="LOKAL ID HD",TVRI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8
+#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://www.dropbox.com/scl/fi/67u903eei2hlhl23gve0z/20261216_205312.png?rlkey=jim38p06gi4n79m3zi9usm4tf&st=krxo8l9z&dl=1" group-title="LOKAL ID HD",TVRI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/tvri/index.m3u8
+#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://www.dropbox.com/scl/fi/67u903eei2hlhl23gve0z/20261216_205312.png?rlkey=jim38p06gi4n79m3zi9usm4tf&st=krxo8l9z&dl=1" group-title="LOKAL ID HD",TVRI World
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
+
+
+
+
+
+#EXTINF:-1 xui-id="5" tvg-id="" tvg-name="RCTI" tvg-logo="https://www.dropbox.com/scl/fi/xy2akx3bt4u91e2zqftx5/20261216_204347.png?rlkey=4byj3arynxgejhepisp8kvyqc&st=82cswj5n&dl=1" group-title="LOKAL ID HD",RCTI1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8
+
+
+
+#EXTINF:-1 xui-id="5" tvg-id="" tvg-name="RCTI" tvg-logo="https://www.dropbox.com/scl/fi/xy2akx3bt4u91e2zqftx5/20261216_204347.png?rlkey=4byj3arynxgejhepisp8kvyqc&st=82cswj5n&dl=1" group-title="LOKAL ID HD",RCTI
+#EXTVLCOPT:http-user-agent=android-R+
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://r-plus.sedotcw3.workers.dev/index.m3u8?id=rcti
+
+
+#EXTINF:-1 xui-id="6" tvg-id="" tvg-name="MNC TV" tvg-logo="https://www.dropbox.com/scl/fi/y0l54wd649ri5fa95erdn/20261216_204812.png?rlkey=5i2sbzqpbo5hiddhjzwml7zbe&st=6wm7nmbu&dl=1" group-title="LOKAL ID HD",MNC TV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8
+
+
+#EXTINF:-1 xui-id="6" tvg-id="" tvg-name="MNC TV" tvg-logo="https://www.dropbox.com/scl/fi/y0l54wd649ri5fa95erdn/20261216_204812.png?rlkey=5i2sbzqpbo5hiddhjzwml7zbe&st=6wm7nmbu&dl=1" group-title="LOKAL ID HD",MNC TV
+#EXTVLCOPT:http-user-agent=android-R+ (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://r-plus.sedotcw3.workers.dev/index.m3u8?id=mnctv
+
+
+
+#EXTINF:-1 xui-id="7" tvg-id="" tvg-name="GTV" tvg-logo="https://www.dropbox.com/scl/fi/yag702r9c9k3h5sg6raea/20261216_204330.png?rlkey=stm6z4m327ttcsi6s0488gh63&st=tzxd0oyl&dl=1" group-title="LOKAL ID HD",GTV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
+
+
+
+#EXTINF:-1 xui-id="7" tvg-id="" tvg-name="GTV" tvg-logo="https://www.dropbox.com/scl/fi/yag702r9c9k3h5sg6raea/20261216_204330.png?rlkey=stm6z4m327ttcsi6s0488gh63&st=tzxd0oyl&dl=1" group-title="LOKAL ID HD",GTV
+#EXTVLCOPT:http-user-agent=android-R+ (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://r-plus.sedotcw3.workers.dev/index.m3u8?id=gtv
 
 
 
 
 
 
-#EXTINF:-1 xui-id="163" tvg-id="" tvg-name="JOWO CHANNEL" tvg-logo="http://spmid.pw:80/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEjq_YLygDMnGyn5M3CV-0_ZPWuwW5phL10zcnAkFE2uan4ih6ctFHIODFj4E_WHvkc.png" group-title="TV DAERAH",JOWO CHANNEL
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRtcx3aF6_I09rmgEmQ2PgFo
-#EXTINF:-1 xui-id="164" tvg-id="" tvg-name="SAKTI TV" tvg-logo="https://logo.streamplay.cyou/tv_daerah/saktitv.png" group-title="TV DAERAH",SAKTI TV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRnt7wOgzkLLpKD-umAfJnwE
-#EXTINF:-1 xui-id="165" tvg-id="" tvg-name="JTV" tvg-logo="http://spmid.pw:80/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEgLDt97NrOzVYJixljf8O-Myx1yKYiLbLadRGNyV9C0IwC-FrrxmO0J8RbNVFHFpTE.png" group-title="TV DAERAH",JTV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRsvDgTDlepValQpwurjPiIk
-#EXTINF:-1 xui-id="166" tvg-id="" tvg-name="GARUDA TV" tvg-logo="http://spmid.pw:80/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEhMu9qtvGQhwmCDxscV_xCoeCNa3TJamMglLK72XIgw1Jsgow0iuzNm56A-SoDFRWs.png" group-title="TV DAERAH",GARUDA TV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRqG4Zej8BB1ZOCKFd6_vTqQ
-#EXTINF:-1 xui-id="168" tvg-id="" tvg-name="BALI TV" tvg-logo="http://spmid.pw:80/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEhMQQBaM4Xal9atZR217ZOoTZpnogACftrcG9fjXRL9wgGYa0VYnYXdUwIuU5k_X_I.png" group-title="TV DAERAH",BALI TV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRhw17-Dfw9UQg1F_tS1jG_I
-#EXTINF:-1 xui-id="170" tvg-id="" tvg-name="TABALONG TV" tvg-logo="https://logo.streamplay.cyou/tv_daerah/tabalong.png" group-title="TV DAERAH",TABALONG TV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRh_1YOwbNCfTiHeXkXQmn2o
-#EXTINF:-1 xui-id="174" tvg-id="" tvg-name="JITV" tvg-logo="https://logo.streamplay.cyou/tv_daerah/jitv.png" group-title="TV DAERAH",JITV
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRpnGFLmEt8Te6s4HeNVsbdA
-#EXTINF:-1 xui-id="177" tvg-id="" tvg-name="TVKU" tvg-logo="http://spmid.pw:80/images/F87xJOsJq_WakErjeAPJPtWYKPGyZaIZafX1wih_qEhVwKWkPg1idPT_bs1cbv4pCmDo2woVHBKueN_QIDDPtBMXf-yC2PjojX5WeDJq4TQ.png" group-title="TV DAERAH",TVKU
-http://spmid.pw:80/play/4O84I8UczkDgudZ5CjpTRrxhdzXVu3c656oF5jeYpxU
+
+
+#EXTINF:-1 xui-id="8" tvg-id="" tvg-name="iNEWS" tvg-logo="https://www.dropbox.com/scl/fi/ogfv85ulkcnynphop7o4m/20261216_204128.png?rlkey=cv7a71iz9jxqcnikvrc3pa0kn&st=cxluqrr8&dl=1" group-title="LOKAL ID HD",iNEWS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
+
+
+
+
+
+#EXTINF:-1 xui-id="9" tvg-id="ANTV" tvg-name="ANTV" tvg-logo="https://www.dropbox.com/scl/fi/qdw7mmrrr0c57hjcf4ip4/20261216_203955.png?rlkey=bjsz8anijq2j12fytobeogayg&st=53vii2he&dl=1" group-title="LOKAL ID HD",ANTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
+
+
+
+
+#EXTINF:-1 xui-id="3" tvg-id="" tvg-name="INDOSIAR" tvg-logo="https://www.dropbox.com/scl/fi/5hb1wyzl2keqp54bfkkzz/20261216_204041.png?rlkey=pkqrvoyhku23u32adf8pfotap&st=i19rkiv6&dl=1" group-title="LOKAL ID HD",INDOSIAR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8
+
+
+
+#EXTINF:-1 xui-id="4" tvg-id="" tvg-name="SCTV" tvg-logo="https://www.dropbox.com/scl/fi/ityxvbnrne2jznm6o0wgz/20261216_204109.png?rlkey=f18b7z83e0z19q27bj6cj2klg&st=vgyxt3s6&dl=1" group-title="LOKAL ID HD",SCTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/sctv/index.m3u8
+
+
+
+
+#EXTINF:-1 xui-id="1" tvg-id="" tvg-name="TRANS 7" tvg-logo="https://www.dropbox.com/scl/fi/a7u2upamw9ho49wsxgnt9/20261216_204409.png?rlkey=76uup6ewwma1svbrcklw0tftw&st=vwxpeuzw&dl=1" group-title="LOKAL ID HD",TRANS 7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
+
+
+#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://www.dropbox.com/scl/fi/19ptn1rngouozyq6gxivq/20261216_204459.png?rlkey=saxinn2bfkm76cjehj5qzl8hx&st=n49mngwd&dl=1" group-title="LOKAL ID HD",TRANS TV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
+
+
+
+#EXTINF:-1 xui-id="10" tvg-id="" tvg-name="TV ONE" tvg-logo="https://www.dropbox.com/scl/fi/t0jibec3yez7gqs6fyh89/20261216_205327.png?rlkey=m8kd4sd4undg51hharn4ylux8&st=ww05o5de&dl=1" group-title="LOKAL ID HD",TV ONE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8
+
+
+#EXTINF:-1 xui-id="11" tvg-id="" tvg-name="MDTV" tvg-logo="https://www.dropbox.com/scl/fi/75ixwb6lf74k6j07pcs5b/20261216_205350.png?rlkey=0wvtvcefu2cg7i97gv7r3vm5g&st=f7hruulm&dl=1" group-title="LOKAL ID HD",MDTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
+
+
+
+#EXTINF:-1 xui-id="12" tvg-id="" tvg-name="METRO TV" tvg-logo="https://www.dropbox.com/scl/fi/r4tfp6ytndbck42mrr7w1/20261216_225712.png?rlkey=ojesbag42nm08viaymfbsosdb&st=2hn74mun&dl=1" group-title="LOKAL ID HD",METRO TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8
+
+
+#EXTINF:-1 xui-id="13" tvg-id="" tvg-name="KOMPAS TV" tvg-logo="https://www.dropbox.com/scl/fi/lqhiykipqn6fr47qtpax6/20261216_203752.png?rlkey=k5o6fyi6ers8hjd9x52ojqk3j&st=72qfwzid&dl=1" group-title="LOKAL ID HD",KOMPAS TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8
+
+
+#EXTINF:-1 xui-id="1782" tvg-id="" tvg-name="MOJI" tvg-logo="https://www.dropbox.com/scl/fi/r9543htx1qd2l5zco9k9e/20261216_203724.png?rlkey=j8lwjsj4np2sxgy1z958c6ebq&st=b434zhc7&dl=1" group-title="LOKAL ID HD",MOJI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8
+
+
+#EXTINF:-1 xui-id="14" tvg-id="" tvg-name="RTV" tvg-logo="https://www.dropbox.com/scl/fi/h0imyy9pxu6ly291qixy6/20261216_230841.png?rlkey=cdgmiuw8w0wioeisfyfmepj13&st=1bhkfsip&dl=1" group-title="LOKAL ID HD",RTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8
+
+
+#EXTINF:0 tvg-id="" tvg-name="" tvg-logo="https://www.dropbox.com/scl/fi/88fef1bz19usgk8pqc7ih/20261216_231014.png?rlkey=cp9051y7uqr82elkob0vka3pg&st=eyzy154t&dl=1" group-title="LOKAL ID HD",BALI TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/balitv/index.m3u8
+
+
+#EXTINF:-1 tvg-id="ChannelJowo.id" tvg-name="Channel Jowo" tvg-logo="https://www.dropbox.com/scl/fi/yzwz4ajazse666outr8nc/20261216_230926.png?rlkey=iplbcnhdpv7phh7yyrxpitrur&st=kfuk6pu1&dl=1" group-title="LOKAL ID HD", Channel Jowo 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://op-flashcon-digdayasd-1.dens.tv/h/h215/stream.m3u8?app_type=web&userid=lite&chname=Channel_Jowo
+
+
+
+#EXTINF:-1 tvg-logo="https://www.dropbox.com/scl/fi/nltnk633op3lmdzxap3rm/20261216_230951.png?rlkey=06nbz4a020ao1tzl1pyry0la1&st=erp9byk0&dl=1" group-title="LOKAL ID HD", HANACARAKA TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/hanacaraka/index.m3u8
+
+
+
+#EXTINF:-1 xui-id="16" tvg-id="" tvg-name="BERITA SATU" tvg-logo="https://www.dropbox.com/scl/fi/eohuhovjsz37c3gnz4mzp/20261216_230905.png?rlkey=xy6sn5jryistd6u9rrt4wdmhx&st=1hu3vjbh&dl=1" group-title="LOKAL ID HD",BERITA SATU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8
+
+
+#EXTINF:-1 tvg-id="820.trans" ch-number="820" tvg-logo="https://www.dropbox.com/scl/fi/ix8trb2p8xf0ozi5vbeqh/20261216_232813.png?rlkey=rtrrberzoheohivzdaj2xq2ml&st=f2svzfgs&dl=1" group-title="LOKAL ID HD",JTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/jtv/index.m3u8
+
+
+
+
+
+
+#EXTINF:-1 xui-id="2" tvg-id="" tvg-name="TRANS TV" tvg-logo="https://www.dropbox.com/scl/fi/rruqq32cupn0qogg0oq3g/20261216_203819.png?rlkey=wvterbt51jpq0inklslrkgvbl&st=y6wrik8t&dl=1" group-title="LOKAL ID HD",BTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8
+
+
+
+
+
+
+
+
+<======================== Malaysia ==========================>
+
+
+
+#EXTINF:-1 tvg-logo="https://tv1.rtm.gov.my/assets/img/logo3.png" group-title="Malaysia",TV 1
+#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
+#EXTVLCOPT:http-user-agent=RTMKlik/3.0.54 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd?id=1
+
+#EXTINF:-1 tvg-logo="https://tv2.rtm.gov.my/assets/img/TV2.png" group-title="Malaysia",TV 2
+#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
+#EXTVLCOPT:http-user-agent=RTMKlik/3.0.54 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/manifest.mpd?id=2
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/jrpahe-del/Logo/refs/heads/main/okey.png" group-title="Malaysia",TV Okey
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://aqfadtv.xyz/clearkey/dash-ck/linear/711/
+https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=1
+
+
+
+
+
+
+
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:mimetype=application/x-mpegURL
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+#KODIPROP:inputstream.ffmpegdirect.stream_mode=timeshift
+#KODIPROP:inputstream.ffmpegdirect.manifest_type=hls
+#EXTINF:-1 tvg-id="AstroAwani.my" tvg-url="https://bit.ly/RtmEpg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/Astro_Awani.png" group-title="Malaysia",Astro Awani
+https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8?c
+
+#EXTINF:-1 group-title="Malaysia" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/Sooka_Travel_%26_Taste.png",Travel&Taste 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_5/dash.mpd
+
+#EXTINF:-1 group-title="Malaysia" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5d/Sooka_Drama_Hotpot.png",Drama Hotpot
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_4/dash.mpd
+
+#EXTINF:-1 group-title="Malaysia" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cb/Sooka_Filem_Mantap.png",Filem Mantap
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_2/dash.mpd
+
+#EXTINF:-1 group-title="Malaysia" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Sooka_Lawak_Sentral.png/640px-Sooka_Lawak_Sentral.png",Lawak Sentral
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_3/dash.mpd
+
+#EXTINF:-1, group-title="Malaysia" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/48/Sooka_Drama_Hebat.png",Drama Hebat
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/80.0.3987.100 Safari/537.36
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_1/dash.mpd
+
+
+#EXTINF:-1 tvg-id="" group-title="Malaysia" ch-number="136" tvg-logo="https://aqfadtv.xyz/logos/OhMyCeria.png",Oh My Ceria!
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_7/dash.mpd
+
+
+#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/APETITO_CHANNEL.jpg" group-title="Malaysia",APETITO
+https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/chunklist_b2596000_slENG.m3u8
+
+#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/AURA_CHANNEL.jpg" group-title="Malaysia",AURA
+https://d1sq2slp9afh7o.cloudfront.net/smil:aura/chunklist_b2596000_slENG.m3u8
+
+#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/FITRAH_CHANNEL.jpg" group-title="Malaysia",FITRAH
+https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/chunklist_b2596000_slENG.m3u8
+
+#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/JR_CHANNEL.jpg" group-title="Malaysia",JR.
+https://d1sq2slp9afh7o.cloudfront.net/smil:jr/chunklist_b2596000_slENG.m3u8
+
+#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/LEAD_CHANNEL.jpg" group-title="Malaysia",LEAD
+https://d1sq2slp9afh7o.cloudfront.net/smil:lead/chunklist_b2596000_slENG.m3u8
+
+#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/ROLL_CHANNEL.jpg" group-title="Malaysia",ROLL
+https://d1sq2slp9afh7o.cloudfront.net/smil:roll/chunklist_b2596000_slENG.m3u8
+
+#EXTINF:-1 tvg-logo="https://rtm-images.glueapi.io/320x0/fast_channel/SNAP_CHANNEL.jpg" group-title="Malaysia",SNAP
+https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
+
 
 
 
